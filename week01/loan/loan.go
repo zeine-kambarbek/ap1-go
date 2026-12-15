@@ -14,3 +14,61 @@ func ValidatePeriod(days int) (bool, string) {
 	}
 	return true, "ok"
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// 1
+func ValidateRating(r float64) (bool, string) {
+	if r < 0 {
+		return false, "valid cant be less than 0"
+	}
+	if r > 5 {
+		return false, "valid cant be more than 5"
+	}
+	return true, "ok"
+}
+
+
+
+
+
+
+
+
+
+
+//2
+import (
+	"errors"
+	"fmt"
+)
+
+func Discount(age int) (int, error) {
+	if age < 0 {
+		return 0, errors.New("age cant be negative")
+	}
+	if age < 18 {
+		return 50, nil
+	}
+	if age <=64 {
+		return 0, nil
+	}
+	return 30, nil
+}
+
+//3
+//start 2 1 0

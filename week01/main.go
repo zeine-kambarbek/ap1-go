@@ -22,13 +22,10 @@ func main() {
 	reader := "teacher"
 
 	switch reader {
-
 	case "student":
 		fmt.Println("limit: 14 days")
-
 	case "teacher":
 		fmt.Println("limit: 30 days")
-
 	default:
 		fmt.Println("limit: 7 days")
 	}

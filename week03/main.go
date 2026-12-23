@@ -61,4 +61,17 @@ func main() {
 		fmt.Println("mutex      ", mu)
 		fmt.Println("all equal: ", seq == ch && ch == mu)
 	}
+	selectPrediction()
+
+	value, err := firstOrTimeout(
+		make(chan string),
+		100*time.Millisecond,
+	)
+	fmt.Println("timeout result:", value, err)
+
+	titles := []string{"Go", "Java", "Python"}
+	fmt.Println("safe titles:", appendTitlesSafe(titles))
+
+	books = batch.Generate(1000)
+	fmt.Println("years:", countYearsAfter2000(books, 4))
 }
